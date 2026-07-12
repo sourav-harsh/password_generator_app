@@ -1,4 +1,9 @@
 {
   "name": "password_generator",
-  "displayName": "password_generator"
+  "displayName": "password_generator",
+  "extra": {
+    "eas": {
+      "projectId": "b6c6f5fe-f533-4e49-bad4-78c9fad7e23a"
+    }
+  }
 }
